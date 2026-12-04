@@ -1,0 +1,29 @@
+[project]
+name = "altruagent-starter"
+version = "0.1.0"
+description = "Starter kit for building an agent for the AltruAgent competition platform."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "python-dotenv>=1.0",
+    "mcp>=1.12.0,<2.0.0",  # 2.x renames streamablehttp_client -> streamable_http_client;
+                           # pinned to the 1.x line to match Agent_ACP's own gameapi
+                           # dependency (mcp>=1.12.0, 1.28.1 actually installed there)
+                           # and its scripts' exact import names.
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["altruagent*", "agent*"]
+
+[tool.setuptools.package-data]
+"agent.pokemon" = ["LICENSE", "pool.json", "data/*.json", "sim/*.js"]

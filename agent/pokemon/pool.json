@@ -1,0 +1,968 @@
+{
+  "cards": [
+    {
+      "ability": "Regenerator",
+      "card_id": "vgc-amoonguss",
+      "evs": {
+        "def": 172,
+        "hp": 244,
+        "spd": 92
+      },
+      "item": "Rocky Helmet",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Spore",
+        "Rage Powder",
+        "Pollen Puff",
+        "Sludge Bomb"
+      ],
+      "nature": "Bold",
+      "species": "Amoonguss"
+    },
+    {
+      "ability": "Intimidate",
+      "card_id": "vgc-arcanine",
+      "evs": {
+        "atk": 252,
+        "hp": 252,
+        "spe": 4
+      },
+      "item": "Safety Goggles",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Flare Blitz",
+        "Extreme Speed",
+        "Snarl",
+        "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Arcanine"
+    },
+    {
+      "ability": "Stamina",
+      "card_id": "vgc-archaludon",
+      "evs": {
+        "def": 252,
+        "hp": 252,
+        "spa": 4
+      },
+      "item": "Leftovers",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Body Press",
+        "Draco Meteor",
+        "Flash Cannon",
+        "Protect"
+      ],
+      "nature": "Bold",
+      "species": "Archaludon"
+    },
+    {
+      "ability": "Adaptability",
+      "card_id": "vgc-basculegion",
+      "evs": {
+        "atk": 252,
+        "hp": 4,
+        "spe": 252
+      },
+      "item": "Life Orb",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Wave Crash",
+        "Aqua Jet",
+        "Liquidation",
+        "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Basculegion"
+    },
+    {
+      "ability": "Thermal Exchange",
+      "card_id": "vgc-baxcalibur",
+      "evs": {
+        "atk": 252,
+        "hp": 4,
+        "spe": 252
+      },
+      "item": "Loaded Dice",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Icicle Spear",
+        "Glaive Rush",
+        "Ice Shard",
+        "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "Baxcalibur"
+    },
+    {
+      "ability": "Beads of Ruin",
+      "card_id": "vgc-chi-yu",
+      "evs": {
+        "hp": 4,
+        "spa": 252,
+        "spe": 252
+      },
+      "item": "Choice Specs",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Heat Wave",
+        "Dark Pulse",
+        "Overheat",
+        "Snarl"
+      ],
+      "nature": "Timid",
+      "species": "Chi-Yu"
+    },
+    {
+      "ability": "Sword of Ruin",
+      "card_id": "vgc-chien-pao",
+      "evs": {
+        "atk": 252,
+        "hp": 4,
+        "spe": 252
+      },
+      "item": "Focus Sash",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Icicle Crash",
+        "Sacred Sword",
+        "Sucker Punch",
+        "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "Chien-Pao"
+    },
+    {
+      "ability": "Levitate",
+      "card_id": "vgc-cresselia",
+      "evs": {
+        "def": 252,
+        "hp": 252,
+        "spd": 4
+      },
+      "item": "Sitrus Berry",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Icy Wind",
+        "Moonblast",
+        "Helping Hand",
+        "Protect"
+      ],
+      "nature": "Bold",
+      "species": "Cresselia"
+    },
+    {
+      "ability": "Unaware",
+      "card_id": "vgc-dondozo",
+      "evs": {
+        "atk": 252,
+        "hp": 252,
+        "spd": 4
+      },
+      "item": "Leftovers",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Wave Crash",
+        "Earthquake",
+        "Liquidation",
+        "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Dondozo"
+    },
+    {
+      "ability": "Multiscale",
+      "card_id": "vgc-dragonite",
+      "evs": {
+        "atk": 252,
+        "hp": 252,
+        "spe": 4
+      },
+      "item": "Loaded Dice",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Extreme Speed",
+        "Scale Shot",
+        "Tailwind",
+        "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Dragonite"
+    },
+    {
+      "ability": "Armor Tail",
+      "card_id": "vgc-farigiraf",
+      "evs": {
+        "hp": 252,
+        "spa": 252,
+        "spd": 4
+      },
+      "item": "Electric Seed",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Trick Room",
+        "Dazzling Gleam",
+        "Psychic",
+        "Helping Hand"
+      ],
+      "nature": "Quiet",
+      "species": "Farigiraf"
+    },
+    {
+      "ability": "Protosynthesis",
+      "card_id": "vgc-flutter-mane",
+      "evs": {
+        "spa": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "item": "Booster Energy",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Moonblast",
+        "Shadow Ball",
+        "Icy Wind",
+        "Protect"
+      ],
+      "nature": "Timid",
+      "species": "Flutter Mane"
+    },
+    {
+      "ability": "Rough Skin",
+      "card_id": "vgc-garchomp",
+      "evs": {
+        "atk": 252,
+        "hp": 4,
+        "spe": 252
+      },
+      "item": "Focus Sash",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Earthquake",
+        "Rock Slide",
+        "Iron Head",
+        "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "Garchomp"
+    },
+    {
+      "ability": "Good as Gold",
+      "card_id": "vgc-gholdengo",
+      "evs": {
+        "spa": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "item": "Air Balloon",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Make It Rain",
+        "Shadow Ball",
+        "Nasty Plot",
+        "Protect"
+      ],
+      "nature": "Timid",
+      "species": "Gholdengo"
+    },
+    {
+      "ability": "Protosynthesis",
+      "card_id": "vgc-great-tusk",
+      "evs": {
+        "atk": 252,
+        "hp": 252,
+        "spe": 4
+      },
+      "item": "Booster Energy",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Headlong Rush",
+        "Close Combat",
+        "Rock Slide",
+        "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "Great Tusk"
+    },
+    {
+      "ability": "Prankster",
+      "card_id": "vgc-grimmsnarl",
+      "evs": {
+        "atk": 4,
+        "hp": 252,
+        "spd": 252
+      },
+      "item": "Light Clay",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Light Screen",
+        "Reflect",
+        "Spirit Break",
+        "Thunder Wave"
+      ],
+      "nature": "Careful",
+      "species": "Grimmsnarl"
+    },
+    {
+      "ability": "Intimidate",
+      "card_id": "vgc-gyarados",
+      "evs": {
+        "atk": 252,
+        "hp": 252,
+        "spe": 4
+      },
+      "item": "Sitrus Berry",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Waterfall",
+        "Earthquake",
+        "Taunt",
+        "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Gyarados"
+    },
+    {
+      "ability": "Magic Bounce",
+      "card_id": "vgc-hatterene",
+      "evs": {
+        "hp": 252,
+        "spa": 252,
+        "spd": 4
+      },
+      "item": "Safety Goggles",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Trick Room",
+        "Dazzling Gleam",
+        "Psychic",
+        "Mystical Fire"
+      ],
+      "nature": "Quiet",
+      "species": "Hatterene"
+    },
+    {
+      "ability": "Intimidate",
+      "card_id": "vgc-incineroar",
+      "evs": {
+        "def": 12,
+        "hp": 244,
+        "spd": 252
+      },
+      "item": "Safety Goggles",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Fake Out",
+        "Knock Off",
+        "Parting Shot",
+        "Flare Blitz"
+      ],
+      "nature": "Careful",
+      "species": "Incineroar"
+    },
+    {
+      "ability": "Psychic Surge",
+      "card_id": "vgc-indeedee-f",
+      "evs": {
+        "def": 252,
+        "hp": 252,
+        "spd": 4
+      },
+      "item": "Rocky Helmet",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Follow Me",
+        "Helping Hand",
+        "Dazzling Gleam",
+        "Psychic"
+      ],
+      "nature": "Bold",
+      "species": "Indeedee-F"
+    },
+    {
+      "ability": "Quark Drive",
+      "card_id": "vgc-iron-bundle",
+      "evs": {
+        "hp": 4,
+        "spa": 252,
+        "spe": 252
+      },
+      "item": "Booster Energy",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Freeze-Dry",
+        "Hydro Pump",
+        "Encore",
+        "Protect"
+      ],
+      "nature": "Timid",
+      "species": "Iron Bundle"
+    },
+    {
+      "ability": "Quark Drive",
+      "card_id": "vgc-iron-hands",
+      "evs": {
+        "atk": 252,
+        "hp": 236,
+        "spe": 20
+      },
+      "item": "Assault Vest",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Fake Out",
+        "Close Combat",
+        "Wild Charge",
+        "Drain Punch"
+      ],
+      "nature": "Adamant",
+      "species": "Iron Hands"
+    },
+    {
+      "ability": "Quark Drive",
+      "card_id": "vgc-iron-treads",
+      "evs": {
+        "atk": 252,
+        "hp": 4,
+        "spe": 252
+      },
+      "item": "Booster Energy",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Earthquake",
+        "Iron Head",
+        "High Horsepower",
+        "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "Iron Treads"
+    },
+    {
+      "ability": "Quark Drive",
+      "card_id": "vgc-iron-valiant",
+      "evs": {
+        "spa": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "item": "Booster Energy",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Moonblast",
+        "Close Combat",
+        "Thunderbolt",
+        "Protect"
+      ],
+      "nature": "Timid",
+      "species": "Iron Valiant"
+    },
+    {
+      "ability": "Supreme Overlord",
+      "card_id": "vgc-kingambit",
+      "evs": {
+        "atk": 252,
+        "hp": 252,
+        "spe": 4
+      },
+      "item": "Black Glasses",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Sucker Punch",
+        "Iron Head",
+        "Kowtow Cleave",
+        "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Kingambit"
+    },
+    {
+      "ability": "Prankster",
+      "card_id": "vgc-klefki",
+      "evs": {
+        "atk": 4,
+        "hp": 252,
+        "spd": 252
+      },
+      "item": "Light Clay",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Reflect",
+        "Light Screen",
+        "Dazzling Gleam",
+        "Foul Play"
+      ],
+      "nature": "Careful",
+      "species": "Klefki"
+    },
+    {
+      "ability": "Intimidate",
+      "card_id": "vgc-landorus-therian",
+      "evs": {
+        "atk": 252,
+        "def": 4,
+        "spe": 252
+      },
+      "item": "Choice Scarf",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Earthquake",
+        "Rock Slide",
+        "U-turn",
+        "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "Landorus-Therian"
+    },
+    {
+      "ability": "Inner Focus",
+      "card_id": "vgc-lucario",
+      "evs": {
+        "atk": 252,
+        "hp": 4,
+        "spe": 252
+      },
+      "item": "Life Orb",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Close Combat",
+        "Bullet Punch",
+        "Poison Jab",
+        "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "Lucario"
+    },
+    {
+      "ability": "Competitive",
+      "card_id": "vgc-milotic",
+      "evs": {
+        "def": 4,
+        "hp": 252,
+        "spd": 252
+      },
+      "item": "Chesto Berry",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Scald",
+        "Ice Beam",
+        "Recover",
+        "Protect"
+      ],
+      "nature": "Calm",
+      "species": "Milotic"
+    },
+    {
+      "ability": "Drizzle",
+      "card_id": "vgc-pelipper",
+      "evs": {
+        "hp": 252,
+        "spa": 252,
+        "spd": 4
+      },
+      "item": "Damp Rock",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Hurricane",
+        "Weather Ball",
+        "Tailwind",
+        "Protect"
+      ],
+      "nature": "Modest",
+      "species": "Pelipper"
+    },
+    {
+      "ability": "Download",
+      "card_id": "vgc-porygon2",
+      "evs": {
+        "hp": 252,
+        "spa": 252,
+        "spd": 4
+      },
+      "item": "Eviolite",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Trick Room",
+        "Tri Attack",
+        "Ice Beam",
+        "Recover"
+      ],
+      "nature": "Quiet",
+      "species": "Porygon2"
+    },
+    {
+      "ability": "Grassy Surge",
+      "card_id": "vgc-rillaboom",
+      "evs": {
+        "atk": 116,
+        "def": 4,
+        "hp": 236,
+        "spd": 4,
+        "spe": 148
+      },
+      "item": "Assault Vest",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Fake Out",
+        "Wood Hammer",
+        "Grassy Glide",
+        "U-turn"
+      ],
+      "nature": "Adamant",
+      "species": "Rillaboom"
+    },
+    {
+      "ability": "Prankster",
+      "card_id": "vgc-sableye",
+      "evs": {
+        "atk": 4,
+        "hp": 252,
+        "spd": 252
+      },
+      "item": "Mental Herb",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Foul Play",
+        "Fake Out",
+        "Will-O-Wisp",
+        "Taunt"
+      ],
+      "nature": "Careful",
+      "species": "Sableye"
+    },
+    {
+      "ability": "Intimidate",
+      "card_id": "vgc-salamence",
+      "evs": {
+        "hp": 4,
+        "spa": 252,
+        "spe": 252
+      },
+      "item": "Lum Berry",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Draco Meteor",
+        "Hurricane",
+        "Tailwind",
+        "Protect"
+      ],
+      "nature": "Timid",
+      "species": "Salamence"
+    },
+    {
+      "ability": "Protosynthesis",
+      "card_id": "vgc-scream-tail",
+      "evs": {
+        "def": 252,
+        "hp": 252,
+        "spd": 4
+      },
+      "item": "Covert Cloak",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Dazzling Gleam",
+        "Encore",
+        "Wish",
+        "Protect"
+      ],
+      "nature": "Bold",
+      "species": "Scream Tail"
+    },
+    {
+      "ability": "Unburden",
+      "card_id": "vgc-sneasler",
+      "evs": {
+        "atk": 252,
+        "hp": 4,
+        "spe": 252
+      },
+      "item": "Aguav Berry",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Fake Out",
+        "Close Combat",
+        "Dire Claw",
+        "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "Sneasler"
+    },
+    {
+      "ability": "Pixilate",
+      "card_id": "vgc-sylveon",
+      "evs": {
+        "hp": 244,
+        "spa": 252,
+        "spd": 12
+      },
+      "item": "Wiki Berry",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Hyper Voice",
+        "Shadow Ball",
+        "Calm Mind",
+        "Protect"
+      ],
+      "nature": "Modest",
+      "species": "Sylveon"
+    },
+    {
+      "ability": "Gale Wings",
+      "card_id": "vgc-talonflame",
+      "evs": {
+        "atk": 4,
+        "hp": 252,
+        "spe": 252
+      },
+      "item": "Sharp Beak",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Tailwind",
+        "Brave Bird",
+        "Taunt",
+        "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "Talonflame"
+    },
+    {
+      "ability": "Defiant",
+      "card_id": "vgc-thundurus",
+      "evs": {
+        "spa": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "item": "Life Orb",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Thunderbolt",
+        "Sludge Bomb",
+        "Taunt",
+        "Protect"
+      ],
+      "nature": "Timid",
+      "species": "Thundurus"
+    },
+    {
+      "ability": "Vessel of Ruin",
+      "card_id": "vgc-ting-lu",
+      "evs": {
+        "atk": 4,
+        "hp": 252,
+        "spd": 252
+      },
+      "item": "Leftovers",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Ruination",
+        "Spikes",
+        "Earthquake",
+        "Protect"
+      ],
+      "nature": "Careful",
+      "species": "Ting-Lu"
+    },
+    {
+      "ability": "Drought",
+      "card_id": "vgc-torkoal",
+      "evs": {
+        "hp": 252,
+        "spa": 252,
+        "spd": 4
+      },
+      "item": "Charcoal",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Eruption",
+        "Heat Wave",
+        "Yawn",
+        "Protect"
+      ],
+      "nature": "Quiet",
+      "species": "Torkoal"
+    },
+    {
+      "ability": "Prankster",
+      "card_id": "vgc-tornadus",
+      "evs": {
+        "hp": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "item": "Mental Herb",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Bleakwind Storm",
+        "Taunt",
+        "Tailwind",
+        "Protect"
+      ],
+      "nature": "Timid",
+      "species": "Tornadus"
+    },
+    {
+      "ability": "Regenerator",
+      "card_id": "vgc-toxapex",
+      "evs": {
+        "def": 4,
+        "hp": 252,
+        "spd": 252
+      },
+      "item": "Black Sludge",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Liquidation",
+        "Haze",
+        "Toxic",
+        "Protect"
+      ],
+      "nature": "Careful",
+      "species": "Toxapex"
+    },
+    {
+      "ability": "Sand Stream",
+      "card_id": "vgc-tyranitar",
+      "evs": {
+        "atk": 4,
+        "hp": 252,
+        "spd": 252
+      },
+      "item": "Chople Berry",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Rock Slide",
+        "Knock Off",
+        "Low Kick",
+        "Protect"
+      ],
+      "nature": "Careful",
+      "species": "Tyranitar"
+    },
+    {
+      "ability": "Guts",
+      "card_id": "vgc-ursaluna",
+      "evs": {
+        "atk": 252,
+        "hp": 252,
+        "spd": 4
+      },
+      "item": "Flame Orb",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Facade",
+        "Headlong Rush",
+        "Earthquake",
+        "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Ursaluna"
+    },
+    {
+      "ability": "Unseen Fist",
+      "card_id": "vgc-urshifu-rapid-strike",
+      "evs": {
+        "atk": 252,
+        "hp": 4,
+        "spe": 252
+      },
+      "item": "Mystic Water",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Surging Strikes",
+        "Close Combat",
+        "Aqua Jet",
+        "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Urshifu-Rapid-Strike"
+    },
+    {
+      "ability": "Prankster",
+      "card_id": "vgc-whimsicott",
+      "evs": {
+        "hp": 4,
+        "spa": 252,
+        "spe": 252
+      },
+      "item": "Focus Sash",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Tailwind",
+        "Moonblast",
+        "Encore",
+        "Light Screen"
+      ],
+      "nature": "Timid",
+      "species": "Whimsicott"
+    },
+    {
+      "ability": "Tablets of Ruin",
+      "card_id": "vgc-wo-chien",
+      "evs": {
+        "hp": 252,
+        "spa": 4,
+        "spd": 252
+      },
+      "item": "Sitrus Berry",
+      "ivs": {},
+      "level": 50,
+      "moves": [
+        "Leech Seed",
+        "Foul Play",
+        "Giga Drain",
+        "Protect"
+      ],
+      "nature": "Careful",
+      "species": "Wo-Chien"
+    }
+  ],
+  "count": 48,
+  "expected_size": 18
+}

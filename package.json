@@ -1,0 +1,8 @@
+{
+  "name": "altruagent-starter",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@pkmn/sim": "0.10.11"
+  }
+}

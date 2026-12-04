@@ -1,0 +1,7 @@
+{
+  "allyTargets": ["adjacentAlly", "adjacentAllyOrSelf", "allies", "allySide", "allyTeam"],
+  "mixedTargetMoves": [
+    "afteryou", "decorate", "floralhealing", "healpulse", "instruct",
+    "pollenpuff", "psychup", "purify", "reflecttype", "roleplay", "skillswap"
+  ]
+}
